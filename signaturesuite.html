@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignatureSuite — Case Study | Chiankem Macbrain</title>
+    <meta name="description" content="SignatureSuite is a multi-branch signature-card registry for credit unions. Role-based access, branch isolation, private storage, and a full activity log.">
+    <link rel="canonical" href="https://chiankem.vercel.app/signaturesuite.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="SignatureSuite — Case Study">
+    <meta property="og:description" content="Multi-branch signature-card registry for credit unions.">
+    <link rel="icon" type="image/png" href="me.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+    <header class="nav-shell">
+        <nav class="nav-bar">
+            <div class="flex items-center justify-between gap-4">
+                <a href="index.html" class="text-lg font-bold tracking-wide text-white">
+                    &lt;<span class="text-accent">CM</span> /&gt;
+                </a>
+                <ul class="hidden lg:flex items-center gap-1">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <details class="mobile-details lg:hidden relative">
+                    <summary aria-label="Open menu" class="cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </summary>
+                    <ul class="mobile-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </details>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section pt-12">
+            <div class="shell">
+                <div class="max-w-3xl space-y-5">
+                    <a href="index.html#projects" class="inline-flex items-center gap-2 text-sm text-copy-soft hover:text-white">
+                        <span aria-hidden="true">←</span> Back to projects
+                    </a>
+                    <span class="eyebrow">Case study · Internal system</span>
+                    <h1 class="section-heading">SignatureSuite</h1>
+                    <p class="section-copy text-lg">
+                        A signature-card registry for credit unions — with branch isolation, private signature storage, and a compliance-grade audit trail.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <span class="badge">Frontend live on Vercel</span>
+                        <span class="badge">Backend offline (Render free tier expired)</span>
+                        <span class="badge">2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="grid gap-8 lg:grid-cols-12">
+                    <div class="lg:col-span-7 rich-content">
+                        <h2>What it is</h2>
+                        <p>
+                            SignatureSuite is a digital registry for member signature cards at a credit union. Staff upload the scanned or photographed signature card, branch admins manage those records within their branch, and a central admin oversees activity across branches.
+                        </p>
+
+                        <h2>Why it was created</h2>
+                        <p>
+                            Credit unions in Cameroon keep member signature cards on paper. Physical cards fade, tear, and get misfiled. When a card is questioned, there is no record of who accessed it, when, or from where.
+                        </p>
+                        <p>
+                            That's not a demo problem. It's a compliance problem — the kind that a risk function asks about.
+                        </p>
+
+                        <h2>What it does</h2>
+                        <ul>
+                            <li>Stores member records with signature-card images on private storage</li>
+                            <li>Organises records by branch</li>
+                            <li>Separate roles: central administrator, branch administrator, staff</li>
+                            <li>Restricts access by branch and role</li>
+                            <li>Signature images are never issued a public URL — access goes through authorization and is logged</li>
+                            <li>Full activity log: who did what, when, with IP and user agent</li>
+                            <li>CSV export of activity logs and member lists</li>
+                        </ul>
+
+                        <h2>The access control decision</h2>
+                        <p>
+                            Central admin <strong>cannot</strong> open member cards or view signature images. Not a limitation — an accountability rule. If the admin opens a card, the log shows <em>"admin viewed card."</em> That trace is the point. So the permission simply isn't granted.
+                        </p>
+                        <p>
+                            It's the kind of boundary most internal systems don't enforce, and it's what makes the activity log meaningful rather than decorative.
+                        </p>
+
+                        <h2>My contribution</h2>
+                        <p>
+                            Designed and developed the full application — domain specification, database schema, role-based access control, and the audit trail.
+                        </p>
+                        <p>
+                            Twenty-six numbered domain rules, each enforced in code and covered by a test. Authorization lives in Policy classes. Domain rules live in Action classes. Every state change writes exactly one log entry inside the same transaction that performs the mutation — after the mutation succeeds, not before.
+                        </p>
+                        <p>
+                            The system was redesigned against a documented security review before any feature work started. The codebase is what the audit specified.
+                        </p>
+                    </div>
+
+                    <aside class="lg:col-span-5 space-y-5">
+                        <div class="info-card">
+                            <p class="kicker">Stack</p>
+                            <ul class="mt-3 space-y-1.5 text-sm text-copy-soft">
+                                <li>Laravel · PHP</li>
+                                <li>PostgreSQL</li>
+                                <li>HTML · CSS · JavaScript</li>
+                                <li>Blade templates</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <p class="kicker">Scale</p>
+                            <ul class="mt-3 space-y-1.5 text-sm text-copy-soft">
+                                <li>3 roles: central admin · branch admin · staff</li>
+                                <li>26 numbered domain rules</li>
+                                <li>Multi-branch isolation</li>
+                                <li>Private signature storage (no public URLs)</li>
+                                <li>Full activity trail + CSV export</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <p class="kicker">Deployment status</p>
+                            <p class="mt-3 text-sm leading-7 text-copy-soft">
+                                The Laravel backend was previously hosted on Render, but the free server expired. The frontend remains deployed on Vercel — the UI shell loads, but there's no connection to a working API. Not currently operational.
+                            </p>
+                            <p class="mt-3 text-sm leading-7 text-copy-soft">
+                                The domain specification and design review are kept with the code and available on request.
+                            </p>
+                        </div>
+
+                        <div class="info-card">
+                            <p class="kicker">Frontend</p>
+                            <p class="mt-3 text-sm leading-7 text-copy-soft">
+                                <a href="https://signature-suite.vercel.app/" target="_blank" rel="noreferrer" class="text-accent hover:underline">signature-suite.vercel.app</a>
+                                — UI shell only; backend offline.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="panel p-7 sm:p-9">
+                    <p class="kicker">What's not there</p>
+                    <p class="mt-3 text-sm leading-7 text-copy-soft max-w-3xl">
+                        No notifications subsystem. No self-service password reset — admin-issued temporary passwords, forced change on first login. Members can't be edited after creation — the name and account number are locked once a card is saved. No public URL is issued for signature images.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="panel p-8 sm:p-10 text-center">
+                    <h2 class="section-heading-sm">Want the domain spec or a walk-through?</h2>
+                    <p class="section-copy mx-auto mt-3">
+                        Documentation is available on request. Email is the fastest way to reach me.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-3 justify-center">
+                        <a href="mailto:chiankemmacbrain@gmail.com?subject=SignatureSuite" class="btn-primary">Ask me about it</a>
+                        <a href="index.html#projects" class="btn-secondary">See other work</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-10">
+        <div class="shell">
+            <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <div class="space-y-1">
+                    <p class="text-sm text-copy-soft">© 2026 Chiankem Macbrain Tsapie Tengim. Bamenda, Cameroon.</p>
+                </div>
+                <div class="flex flex-wrap gap-4 text-sm text-copy-soft">
+                    <a href="https://github.com/macsystemsdev" target="_blank" rel="noreferrer" class="hover:text-white">GitHub</a>
+                    <a href="https://www.linkedin.com/in/chiankem-macbrain" target="_blank" rel="noreferrer" class="hover:text-white">LinkedIn</a>
+                    <a href="mailto:chiankemmacbrain@gmail.com" class="hover:text-white">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,260 +1,248 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Full Stack Developer specializing in Laravel and modern web applications in Cameroon">
-    <meta name="author" content="Chiankem Macbrain">
-    <meta name="keywords" content="HTML, CSS, JavaScript, PHP, Laravel, Bootstrap, Hire, Developer, Web, git, github">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chiankem Macbrain | Full Stack Web Developer</title>
+    <title>Chiankem Macbrain — Backend Engineer, Laravel & PHP</title>
+    <meta name="description"
+        content="Backend engineer building practical software systems with Laravel and PHP. Computer engineering student in Bamenda, Cameroon. Currently building RollupHQ.">
+    <meta name="author" content="Chiankem Macbrain Tsapie Tengim">
+    <link rel="canonical" href="https://chiankem.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chiankem Macbrain — Backend Engineer">
+    <meta property="og:description"
+        content="Backend engineer building practical software systems with Laravel and PHP.">
+    <meta property="og:url" content="https://chiankem.vercel.app/">
+    <meta property="og:image" content="https://chiankem.vercel.app/me.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="me.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Chiankem Macbrain Tsapie Tengim",
+        "jobTitle": "Backend Engineer",
+        "url": "https://chiankem.vercel.app/",
+        "image": "https://chiankem.vercel.app/me.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Bamenda", "addressCountry": "CM" },
+        "alumniOf": "National Higher Polytechnic Institute (NAHPI), University of Bamenda",
+        "sameAs": [
+            "https://github.com/macsystemsdev",
+            "https://www.linkedin.com/in/chiankem-macbrain"
+        ],
+        "knowsAbout": ["Laravel", "PHP", "MySQL", "PostgreSQL", "Redis", "Docker"]
+    }
+    </script>
 </head>
-<body class="bg-stone-950 text-white antialiased">
-    <div class="relative min-h-screen overflow-x-clip bg-[radial-gradient(circle_at_top,_rgba(79,163,184,0.16),_transparent_34%),linear-gradient(180deg,_#151515_0%,_#0c0c0c_100%)]">
-        <div class="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[32rem] bg-[radial-gradient(circle_at_top_right,_rgba(79,163,184,0.15),_transparent_28%)]"></div>
 
-        <header class="sticky top-0 z-50">
-            <nav class="mx-auto mt-4 w-[min(100%-1rem,72rem)] rounded-2xl border border-white/10 bg-[#2F2F2F]/90 px-4 py-3 shadow-[0_18px_45px_rgba(0,0,0,0.22)] backdrop-blur sm:px-6">
-                <div class="flex items-center justify-between gap-4">
-                    <a class="text-xl font-bold tracking-wide text-white transition hover:text-accent" href="index.html">
-                        &lt;<span class="text-accent">CM</span> /&gt;
-                    </a>
-
-                    <ul class="hidden items-center gap-2 lg:flex">
-                        <li><a href="index.html" class="nav-link nav-link-active">Home</a></li>
-                        <li><a href="about.html" class="nav-link">About</a></li>
-                        <li><a href="index.html#skills" class="nav-link">Skills</a></li>
-                        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
-                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+<body class="antialiased">
+    <header class="nav-shell">
+        <nav class="nav-bar">
+            <div class="flex items-center justify-between gap-4">
+                <a href="index.html" class="text-lg font-bold tracking-wide text-white">
+                    &lt;<span class="text-accent">CM</span> /&gt;
+                </a>
+                <ul class="hidden lg:flex items-center gap-1">
+                    <li><a href="index.html" class="nav-link nav-link-active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <details class="mobile-details lg:hidden relative">
+                    <summary aria-label="Open menu" class="cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </summary>
+                    <ul class="mobile-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
-                </div>
-            </nav>
-        </header>
+                </details>
+            </div>
+        </nav>
+    </header>
 
-        <main>
-            <section class="section overflow-hidden pt-12 sm:pt-16">
-                <div class="shell">
-                    <div class="panel relative overflow-hidden px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16">
-                        <div class="hero-orb left-[-5rem] top-[-4rem] h-40 w-40 bg-accent/20"></div>
-                        <div class="hero-orb bottom-[-6rem] right-[-4rem] h-56 w-56 bg-sky-500/10"></div>
-
-                        <div class="relative section-grid gap-12 lg:items-center">
-                            <div class="space-y-8">
-                                <div class="space-y-5">
-                                    <span class="eyebrow">Laravel • PHP • Product-focused</span>
-                                    <div class="space-y-4">
-                                        <p class="font-display text-xl font-semibold uppercase tracking-[0.18em] text-white/75 sm:text-2xl">
-                                            Chiankem Macbrain
-                                        </p>
-                                        <p class="kicker">Full-stack engineer based in Cameroon</p>
-                                        <h1 class="font-display text-4xl font-bold leading-tight text-white text-balance sm:text-5xl lg:text-6xl">
-                                            I build dependable web products that look sharp and scale cleanly.
-                                        </h1>
-                                        <p class="max-w-2xl text-base leading-8 text-copy-soft sm:text-lg">
-                                            I help founders, teams, and organizations turn ideas into polished Laravel applications with clear architecture, responsive interfaces, and workflows that are easy to maintain.
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <div class="flex flex-wrap gap-3">
-                                    <a href="#projects" class="btn-primary">View projects</a>
-                                    <a href="contact.html" class="btn-secondary">Hire me</a>
-                                    <a href="https://wa.me/237673222847?text=Hello%20Macbrain,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20work%20with%20you."
-                                        target="_blank" rel="noreferrer" class="btn-ghost">Chat on WhatsApp</a>
-                                </div>
-
-                                <div class="grid gap-4 sm:grid-cols-3">
-                                    <div class="stat-card">
-                                        <p class="text-3xl font-bold text-white">Laravel</p>
-                                        <p class="mt-2 text-sm text-copy-soft">Backend systems, CRUD platforms, and scalable admin workflows.</p>
-                                    </div>
-                                    <div class="stat-card">
-                                        <p class="text-3xl font-bold text-white">UI + UX</p>
-                                        <p class="mt-2 text-sm text-copy-soft">Interfaces shaped for clarity, confidence, and fast decision-making.</p>
-                                    </div>
-                                    <div class="stat-card">
-                                        <p class="text-3xl font-bold text-white">Delivery</p>
-                                        <p class="mt-2 text-sm text-copy-soft">Readable code, steady iteration, and features that stay maintainable.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="space-y-5">
-                                <div class="panel-soft overflow-hidden p-3 h-full">
-                                    <img src="me.png" alt="Portrait of Chiankem Macbrain"
-                                        class="h-full w-full max-h-[34rem] min-h-[24rem] rounded-[1.5rem] object-cover object-center">
-                                </div>
-
-                                <div class="grid gap-4 sm:grid-cols-2">
-                                    <div class="info-card">
-                                        <p class="text-sm uppercase tracking-[0.22em] text-copy-muted">Primary focus</p>
-                                        <p class="mt-3 text-xl font-semibold text-white">Modern Laravel applications</p>
-                                        <p class="mt-2 text-sm leading-7 text-copy-soft">API-driven backends, content systems, dashboards, and business workflows.</p>
-                                    </div>
-                                    <div class="info-card">
-                                        <p class="text-sm uppercase tracking-[0.22em] text-copy-muted">Working style</p>
-                                        <p class="mt-3 text-xl font-semibold text-white">Calm, structured, collaborative</p>
-                                        <p class="mt-2 text-sm leading-7 text-copy-soft">I focus on clean execution, stable delivery, and communication that keeps projects moving.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="shell">
-                    <div class="section-grid gap-12">
-                        <div class="space-y-5">
-                            <span class="eyebrow">About me</span>
-                            <h2 class="section-heading">Engineering discipline with a product mindset.</h2>
-                            <p class="section-copy">
-                                I&apos;m a computer engineering student and full-stack developer who enjoys translating real requirements into stable software. My best work sits at the intersection of backend structure, usable interfaces, and sensible delivery.
-                            </p>
-                            <p class="section-copy">
-                                From database-backed Laravel applications to responsive frontends, I care about building systems people can trust and teams can extend without friction.
-                            </p>
-                            <a href="about.html" class="btn-secondary">Read full profile</a>
-                        </div>
-
-                        <div class="grid gap-5 sm:grid-cols-2">
-                            <div class="info-card">
-                                <p class="kicker">What I deliver</p>
-                                <h3 class="mt-3 text-2xl font-semibold text-white">Clean architecture</h3>
-                                <p class="mt-3 text-sm leading-7 text-copy-soft">Thoughtful application structure, manageable data flows, and code that stays readable as features grow.</p>
-                            </div>
-                            <div class="info-card">
-                                <p class="kicker">What I improve</p>
-                                <h3 class="mt-3 text-2xl font-semibold text-white">User confidence</h3>
-                                <p class="mt-3 text-sm leading-7 text-copy-soft">Sharper layouts, better hierarchy, and clearer calls to action so each page feels easier to use.</p>
-                            </div>
-                            <div class="info-card sm:col-span-2">
-                                <p class="kicker">How I work</p>
-                                <h3 class="mt-3 text-2xl font-semibold text-white">Reliable communication and steady execution</h3>
-                                <p class="mt-3 text-sm leading-7 text-copy-soft">
-                                    I value maintainability, collaboration, and momentum. That means shipping features carefully, reducing future cleanup, and keeping the product experience consistent across the site.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="skills" class="section">
-                <div class="shell">
-                    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-                        <div class="space-y-4">
-                            <span class="eyebrow">Technical stack</span>
-                            <h2 class="section-heading">Tools I use to build modern web experiences.</h2>
-                            <p class="section-copy">A focused stack for delivering performant interfaces, stable backends, and collaborative development workflows.</p>
-                        </div>
-                    </div>
-
-                    <div class="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-                        <article class="info-card">
-                            <p class="kicker">Frontend</p>
-                            <h3 class="mt-3 text-2xl font-semibold text-white">Responsive interfaces</h3>
-                            <p class="mt-3 text-sm leading-7 text-copy-soft">HTML5, CSS3, Tailwind, Bootstrap, and JavaScript for pages that feel clear on desktop and mobile.</p>
-                        </article>
-                        <article class="info-card">
-                            <p class="kicker">Backend</p>
-                            <h3 class="mt-3 text-2xl font-semibold text-white">Laravel systems</h3>
-                            <p class="mt-3 text-sm leading-7 text-copy-soft">PHP, Laravel, MySQL, validation, business logic, admin tooling, and practical REST-style integrations.</p>
-                        </article>
-                        <article class="info-card">
-                            <p class="kicker">Workflow</p>
-                            <h3 class="mt-3 text-2xl font-semibold text-white">Team collaboration</h3>
-                            <p class="mt-3 text-sm leading-7 text-copy-soft">Git, GitHub, VS Code, iteration, and code organization that makes collaboration smoother.</p>
-                        </article>
-                        <article class="info-card">
-                            <p class="kicker">Strengths</p>
-                            <h3 class="mt-3 text-2xl font-semibold text-white">Practical thinking</h3>
-                            <p class="mt-3 text-sm leading-7 text-copy-soft">MVC architecture, CRUD workflows, responsive design, and solving product problems without overcomplication.</p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <section id="projects" class="section">
-                <div class="shell">
-                    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-                        <div class="space-y-4">
-                            <span class="eyebrow">Selected work</span>
-                            <h2 class="section-heading">Projects that show how I approach real product work.</h2>
-                            <p class="section-copy">Each project balances backend functionality, thoughtful structure, and a user experience that supports the product goal.</p>
-                        </div>
-                    </div>
-
-                    <div class="panel mt-10 px-6 py-12 text-center text-copy-soft">
-                        Projects will appear here soon.
-                    </div>
-                </div>
-            </section>
-
-            <section class="section pt-0">
-                <div class="shell">
-                    <div class="panel relative overflow-hidden px-6 py-10 sm:px-10 sm:py-12">
-                        <div class="hero-orb right-[-3rem] top-[-3rem] h-40 w-40 bg-cyan-400/15"></div>
-                        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-                            <div class="max-w-3xl space-y-4">
-                                <span class="eyebrow">Open to work</span>
-                                <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Need a Laravel developer who can tighten both the product and the presentation?</h2>
-                                <p class="text-base leading-8 text-copy-soft">
-                                    I can help with new builds, feature refinement, admin dashboards, and interface cleanup that makes the product feel more trustworthy.
-                                </p>
-                            </div>
-                            <div class="flex flex-wrap gap-3">
-                                <a href="contact.html" class="btn-primary">Get in touch</a>
-                                <a href="about.html" class="btn-secondary">More about me</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="border-t border-white/10 bg-black/20">
-            <div class="shell py-10">
-                <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
-                    <div class="space-y-4">
-                        <span class="eyebrow">Let&apos;s build</span>
-                        <div class="space-y-3">
-                            <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Ready to turn an idea into a reliable product?</h2>
-                            <p class="max-w-2xl text-sm leading-7 text-copy-soft sm:text-base">
-                                I build Laravel-first web applications with clean backend architecture, thoughtful interfaces, and a focus on shipping work that lasts.
-                            </p>
-                        </div>
+    <main>
+        <!-- HERO -->
+        <section class="section pt-12">
+            <div class="shell">
+                <div class="grid gap-10 lg:grid-cols-12 lg:gap-14 lg:items-center">
+                    <div class="lg:col-span-7 space-y-7">
+                        <span class="eyebrow">Backend Engineer · Bamenda, Cameroon</span>
+                        <h1 class="section-heading">
+                            I build practical software systems end to end.
+                        </h1>
+                        <p class="section-copy max-w-xl">
+                            Laravel and PHP backend work — data modelling, access control, transactional flows, and the
+                            unglamorous parts that keep products reliable. Two products I designed, tested, and shipped.
+                        </p>
                         <div class="flex flex-wrap gap-3">
-                            <a href="contact.html" class="btn-primary">Start a project</a>
-                            <a href="https://wa.me/237673222847?text=Hello%20Macbrain,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20work%20with%20you." target="_blank" rel="noreferrer" class="btn-secondary">WhatsApp</a>
+                            <a href="#projects" class="btn-primary">See projects</a>
+                            <a href="contact.html" class="btn-secondary">Get in touch</a>
+                            <a href="https://github.com/macsystemsdev" target="_blank" rel="noreferrer"
+                                class="btn-ghost">GitHub</a>
                         </div>
                     </div>
-
-                    <div class="grid gap-6 sm:grid-cols-2">
-                        <div class="space-y-3">
-                            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-copy-muted">Contact</h3>
-                            <a href="mailto:chiankemmacbrain@gmail.com" class="block text-sm text-copy-soft hover:text-white">chiankemmacbrain@gmail.com</a>
-                            <a href="https://wa.me/237673222847?text=Hello%20Macbrain,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20work%20with%20you." target="_blank" rel="noreferrer" class="block text-sm text-copy-soft hover:text-white">+237 673 222 847</a>
-                            <p class="text-sm text-copy-soft">Awing Quarter, Bamenda, Cameroon</p>
-                        </div>
-
-                        <div class="space-y-3">
-                            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-copy-muted">Elsewhere</h3>
-                            <a href="https://github.com/MacCrrypt" target="_blank" rel="noreferrer" class="block text-sm text-copy-soft hover:text-white">GitHub</a>
-                            <a href="https://www.linkedin.com/in/chiankem-macbrain-tsapie-tengim-70b4303b4" target="_blank" rel="noreferrer" class="block text-sm text-copy-soft hover:text-white">LinkedIn</a>
-                            <a href="https://x.com/mac_crrypt" target="_blank" rel="noreferrer" class="block text-sm text-copy-soft hover:text-white">X / Twitter</a>
+                    <div class="lg:col-span-5">
+                        <div class="avatar">
+                            <img src="me.png" alt="Portrait of Chiankem Macbrain">
                         </div>
                     </div>
-                </div>
-
-                <div class="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-sm text-copy-muted sm:flex-row sm:items-center sm:justify-between">
-                    <p>&copy; 2026 Chiankem Macbrain. Laravel developer focused on robust products.</p>
-                    <p>Built with clarity, performance, and maintainability in mind.</p>
                 </div>
             </div>
-        </footer>
-    </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section pt-4">
+            <div class="shell">
+                <div class="flex flex-col gap-2">
+                    <span class="eyebrow">Selected work</span>
+                    <h2 class="section-heading">Two systems, built and shipped.</h2>
+                </div>
+                <div class="mt-10 grid gap-6 md:grid-cols-2">
+                    <a href="rolluphq.html" class="project-card group">
+                        <img src="https://rolluphq.online/images/marketing/rolluphq-projects-overview.png"
+                            alt="RollupHQ projects dashboard" class="project-card-image" loading="lazy">
+                        <div class="project-card-body">
+                            <div class="flex items-center gap-2 text-xs">
+                                <span class="badge">Live</span>
+                                <span class="badge">SaaS</span>
+                                <span class="badge">2026</span>
+                            </div>
+                            <h3 class="section-heading-sm">RollupHQ</h3>
+                            <p class="text-sm leading-7 text-copy-soft flex-1">
+                                Operational work-management for teams. Assign responsibilities, submit evidence, review,
+                                and roll up the day — with an accountability loop that doesn't stop at "Done."
+                            </p>
+                            <span class="text-sm font-semibold text-accent">Read case study →</span>
+                        </div>
+                    </a>
+
+                    <a href="signaturesuite.html" class="project-card group">
+                        <div class="project-card-body flex-1">
+                            <div class="flex items-center gap-2 text-xs">
+                                <span class="badge">Frontend live</span>
+                                <span class="badge">Backend offline</span>
+                                <span class="badge">2026</span>
+                            </div>
+                            <h3 class="section-heading-sm">SignatureSuite</h3>
+                            <p class="text-sm leading-7 text-copy-soft flex-1">
+                                Multi-branch signature-card registry for credit unions. Role-based access, branch
+                                isolation, private signature storage, and a full activity log for audit.
+                            </p>
+                            <span class="text-sm font-semibold text-accent">Read case study →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section pt-4">
+            <div class="shell">
+                <div class="flex flex-col gap-2">
+                    <span class="eyebrow">What I work with</span>
+                    <h2 class="section-heading">A focused stack, mostly backend.</h2>
+                </div>
+                <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                    <div class="info-card">
+                        <p class="kicker">Backend</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">PHP, Laravel 13, Livewire 4, Pest.</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="kicker">Data</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">MySQL, PostgreSQL, Redis.</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="kicker">Infrastructure</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">Docker, Nginx, Oracle Cloud, Laravel Horizon,
+                            Laravel Reverb.</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="kicker">Frontend</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">Blade, Tailwind CSS, Alpine.js, JavaScript.</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="kicker">Admin</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">Filament 5, custom Livewire dashboards.</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="kicker">Tooling</p>
+                        <p class="mt-3 text-sm leading-7 text-copy-soft">Git, GitHub, Vite, Composer, Pest.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BACKGROUND -->
+        <section class="section pt-4">
+            <div class="shell">
+                <div class="panel p-7 sm:p-10">
+                    <div class="grid gap-8 lg:grid-cols-2">
+                        <div class="space-y-4">
+                            <p class="kicker">Background</p>
+                            <h2 class="section-heading-sm">Computer engineering student, backend developer.</h2>
+                            <p class="section-copy">
+                                Currently an undergraduate in Computer Engineering at the National Higher Polytechnic
+                                Institute (NAHPI), University of Bamenda. Two internship periods at Nexinch — Laravel
+                                feature work, Filament dashboards, deployment, and networking.
+                            </p>
+                        </div>
+                        <div class="space-y-4">
+                            <p class="kicker">Approach</p>
+                            <p class="section-copy">
+                                Policy-first authorization. Domain rules in Actions, not controllers. Testing as part of
+                                the work — not an afterthought. Invariants written down before features. Every decision
+                                is meant to be defensible after the fact.
+                            </p>
+                            <a href="about.html" class="btn-secondary">More about me →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section pt-4">
+            <div class="shell">
+                <div class="panel p-8 sm:p-12 text-center">
+                    <h2 class="section-heading-sm">Have a project, or want to talk shop?</h2>
+                    <p class="section-copy mx-auto mt-3">
+                        Email is the fastest way to reach me. I reply within a couple of days.
+                    </p>
+                    <div class="mt-7 flex flex-wrap gap-3 justify-center">
+                        <a href="mailto:chiankemmacbrain@gmail.com" class="btn-primary">chiankemmacbrain@gmail.com</a>
+                        <a href="contact.html" class="btn-secondary">More contact options</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-10 mt-4">
+        <div class="shell">
+            <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <div class="space-y-1">
+                    <p class="text-sm text-copy-soft">© 2026 Chiankem Macbrain Tsapie Tengim. Bamenda, Cameroon.</p>
+                    <p class="text-xs text-copy-muted">Backend engineer — Laravel, PHP.</p>
+                </div>
+                <div class="flex flex-wrap gap-4 text-sm text-copy-soft">
+                    <a href="https://github.com/macsystemsdev" target="_blank" rel="noreferrer"
+                        class="hover:text-white">GitHub</a>
+                    <a href="https://www.linkedin.com/in/chiankem-macbrain" target="_blank" rel="noreferrer"
+                        class="hover:text-white">LinkedIn</a>
+                    <a href="mailto:chiankemmacbrain@gmail.com" class="hover:text-white">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
+
 </html>

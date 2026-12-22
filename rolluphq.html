@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RollupHQ — Case Study | Chiankem Macbrain</title>
+    <meta name="description" content="RollupHQ is an operational work-management platform for teams. Assign responsibilities, submit evidence, review, and roll up the day. Case study.">
+    <link rel="canonical" href="https://chiankem.vercel.app/rolluphq.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="RollupHQ — Case Study">
+    <meta property="og:description" content="Operational work-management platform for teams. Live at rolluphq.online.">
+    <meta property="og:image" content="https://rolluphq.online/images/marketing/rolluphq-projects-overview.png">
+    <link rel="icon" type="image/png" href="me.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+    <header class="nav-shell">
+        <nav class="nav-bar">
+            <div class="flex items-center justify-between gap-4">
+                <a href="index.html" class="text-lg font-bold tracking-wide text-white">
+                    &lt;<span class="text-accent">CM</span> /&gt;
+                </a>
+                <ul class="hidden lg:flex items-center gap-1">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <details class="mobile-details lg:hidden relative">
+                    <summary aria-label="Open menu" class="cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </summary>
+                    <ul class="mobile-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </details>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section pt-12">
+            <div class="shell">
+                <div class="max-w-3xl space-y-5">
+                    <a href="index.html#projects" class="inline-flex items-center gap-2 text-sm text-copy-soft hover:text-white">
+                        <span aria-hidden="true">←</span> Back to projects
+                    </a>
+                    <span class="eyebrow">Case study · SaaS · Live</span>
+                    <h1 class="section-heading">RollupHQ</h1>
+                    <p class="section-copy text-lg">
+                        Accountability software for teams that can't lose the thread. Assign responsibilities, submit evidence, review, and roll up the day — with a loop that doesn't stop at "Done."
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="https://rolluphq.online" target="_blank" rel="noreferrer" class="btn-primary">Visit rolluphq.online →</a>
+                        <a href="https://github.com/macsystemsdev" target="_blank" rel="noreferrer" class="btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="img-frame">
+                    <img
+                        src="https://rolluphq.online/images/marketing/rolluphq-projects-overview.png"
+                        alt="RollupHQ projects dashboard showing active projects, statuses, and task counts">
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="grid gap-8 lg:grid-cols-12">
+                    <div class="lg:col-span-7 rich-content">
+                        <h2>The problem</h2>
+                        <p>
+                            Teams coordinate on WhatsApp, spreadsheets, and verbal conversations. These tools carry <em>communication</em> but not <em>structure</em>. Nobody can answer "who owns this, is it done, has anyone reviewed it" without pinging three people.
+                        </p>
+                        <p>
+                            The gap isn't messaging. It's the process between assignment and verified completion — the parts that decide whether work actually lands.
+                        </p>
+
+                        <h2>What it does</h2>
+                        <p>
+                            RollupHQ is a work-management platform built around one specific loop:
+                        </p>
+                        <p class="text-white font-medium">
+                            Assign → Execute → Submit evidence → Review → Approve or return.
+                        </p>
+                        <p>
+                            A daily work log rolls up into a summary the team leader writes each evening — the "5 PM Rollup." Blockers auto-escalate: 24 hours to the team leader, 72 hours to the workspace admin. A task returned three times escalates to admin intervention instead of looping forever.
+                        </p>
+                        <p>
+                            The structure underneath: <strong>Organization → Workspace → Team → Project → Task</strong>. Submissions, blockers, comments, announcements, assignments, and activity logs attach to any of these scopes through polymorphic relations.
+                        </p>
+
+                        <h2>My contribution</h2>
+                        <p>
+                            Founder and primary developer. Architecture, backend, frontend, database design, access control, deployment, and infrastructure — all of it.
+                        </p>
+
+                        
+                    </div>
+
+                    <aside class="lg:col-span-5 space-y-5">
+                        <div class="info-card">
+                            <p class="kicker">Stack</p>
+                            <ul class="mt-3 space-y-1.5 text-sm text-copy-soft">
+                                <li>Laravel 13 · PHP 8.4</li>
+                                <li>Livewire 4 · Filament 5</li>
+                                <li>MySQL · Redis</li>
+                                <li>Laravel Horizon · Laravel Reverb</li>
+                                <li>Tailwind CSS v4 · Alpine.js · Vite</li>
+                                <li>Docker Compose</li>
+                                <li>Oracle Cloud · Nginx · Let's Encrypt</li>
+                                <li>Resend (transactional email)</li>
+                                <li>Pest — 905 tests, 1,636 assertions, parallel</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <p class="kicker">The loop, once more</p>
+                            <ol class="mt-3 space-y-1.5 text-sm text-copy-soft list-decimal pl-5">
+                                <li>Organise workspaces, teams, projects</li>
+                                <li>Assign a task to a person</li>
+                                <li>Track progress, daily logs, blockers</li>
+                                <li>Submit evidence (file, link, or note)</li>
+                                <li>Reviewer approves or returns</li>
+                                <li>5 PM Rollup, blocker escalations</li>
+                            </ol>
+                        </div>
+
+                        <div class="info-card">
+                            <p class="kicker">Try it</p>
+                            <p class="mt-3 text-sm leading-7 text-copy-soft">
+                                Free plan available. Sign up at <a href="https://rolluphq.online" target="_blank" rel="noreferrer" class="text-accent hover:underline">rolluphq.online</a>.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="grid gap-5 md:grid-cols-2">
+                    <div class="img-frame">
+                        <img
+                            src="https://rolluphq.online/images/marketing/rolluphq-task-details.png"
+                            alt="Task detail view in RollupHQ showing assignment, submission, and daily rollup fields"
+                            loading="lazy">
+                    </div>
+                    <div class="img-frame">
+                        <img
+                            src="https://rolluphq.online/images/marketing/rolluphq-daily-rollups.png"
+                            alt="Team 5 PM Rollups view showing member logs and leader summary"
+                            loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="panel p-7 sm:p-9">
+                    <p class="kicker">What's not there</p>
+                    <p class="mt-3 text-sm leading-7 text-copy-soft max-w-3xl">
+                        Early-stage product. No paid tier live yet (Mobile Money is planned). No native mobile app. No offline support. No public customer references. The free plan is available and everything in the workflow described above is live.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="shell">
+                <div class="panel p-8 sm:p-10 text-center">
+                    <h2 class="section-heading-sm">Want to try it, or ask about a specific decision?</h2>
+                    <div class="mt-6 flex flex-wrap gap-3 justify-center">
+                        <a href="https://rolluphq.online" target="_blank" rel="noreferrer" class="btn-primary">Open RollupHQ →</a>
+                        <a href="mailto:chiankemmacbrain@gmail.com?subject=RollupHQ" class="btn-secondary">Ask me about it</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-10">
+        <div class="shell">
+            <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <div class="space-y-1">
+                    <p class="text-sm text-copy-soft">© 2026 Chiankem Macbrain Tsapie Tengim. Bamenda, Cameroon.</p>
+                </div>
+                <div class="flex flex-wrap gap-4 text-sm text-copy-soft">
+                    <a href="https://github.com/macsystemsdev" target="_blank" rel="noreferrer" class="hover:text-white">GitHub</a>
+                    <a href="https://www.linkedin.com/in/chiankem-macbrain" target="_blank" rel="noreferrer" class="hover:text-white">LinkedIn</a>
+                    <a href="mailto:chiankemmacbrain@gmail.com" class="hover:text-white">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
